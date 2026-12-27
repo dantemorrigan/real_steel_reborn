@@ -1,0 +1,45 @@
+[D3D12]
+d3d12_allow_variable_refresh_rate_and_tearing = false
+
+[GPU]
+gpu = "d3d12"
+draw_resolution_scale_x = 3
+draw_resolution_scale_y = 3
+framerate_limit = 60
+vsync = true
+
+[General]
+allow_plugins = false
+disable_doubleclick_fullscreen = true
+
+[HID]
+hid = "xinput"
+keyboard_mode = 1
+vibration = true
+
+[HID.WinKey]
+keybind_a = "0x01 J E"
+keybind_b = "0x02 K Q 0x08"
+keybind_back = "0x09"
+keybind_dpad_down = "0x28"
+keybind_dpad_left = "0x25"
+keybind_dpad_right = "0x27"
+keybind_dpad_up = "0x26"
+keybind_guide = "0x24"
+keybind_left_shoulder = "C"
+keybind_left_thumb = "Z"
+keybind_left_thumb_down = "S"
+keybind_left_thumb_left = "A"
+keybind_left_thumb_right = "D"
+keybind_left_thumb_up = "W"
+keybind_left_trigger = "0x11"
+keybind_right_shoulder = "0x10 0x04"
+keybind_right_thumb = "X"
+keybind_right_thumb_down = "0x65"
+keybind_right_thumb_left = "0x64"
+keybind_right_thumb_right = "0x66"
+keybind_right_thumb_up = "0x68"
+keybind_right_trigger = "0x20"
+keybind_start = "0x0D P"
+keybind_x = "0x05 U R"
+keybind_y = "0x06 I F"

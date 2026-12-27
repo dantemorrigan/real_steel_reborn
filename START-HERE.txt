@@ -1,0 +1,35 @@
+REAL STEEL REBORN                                      WINDOWS x64   /   1.0.0
+
+You need your own Real Steel Xbox 360 XBLA game file. Game data is not included.
+
+1   Extract the ZIP to a writable folder. Connect your Xbox controller first.
+    Open Real Steel Reborn.exe.
+
+2   Click Choose file and select the file inside 584111E0\000D0000.
+    The file often has no extension. Click Set up Xenia.
+    The first setup downloads and verifies Xenia Canary from GitHub.
+
+3   In Xenia choose Create Profile, enter a local name and click Create.
+    Close Xenia. The game starts automatically in full screen.
+
+NEXT TIME
+    Open Real Steel Reborn.exe. Hold Shift at launch to choose the file again.
+    Keep the Xenia folder. It holds your profile, saves and settings.
+
+PLAY TOGETHER
+    One Xbox controller becomes player one. The keyboard becomes player two.
+    Choose Match Modes > Multiplayer. Press Start and Enter or P.
+    With no controller in slot one, the keyboard controls player one.
+
+KEYS
+    WASD          Move              Left / right click    Heavy punches
+    R / F         Light punches     E / Q                 Confirm / back
+    Space         Guard             Shift + punch         Tech move
+    Ctrl + WASD   Sway              C + WASD              Dodge
+    Enter or P    Start / pause     F11                   Full screen
+
+HELP
+    See GUIDE.md for offline setup, updates and backups.
+    Install Microsoft Visual C++ x64 if Xenia cannot start.
+    https://aka.ms/vs/17/release/vc_redist.x64.exe
+    https://github.com/dantemorrigan/real_steel_reborn
